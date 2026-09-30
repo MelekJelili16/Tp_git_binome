@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ma page</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Salut !</h1>
+    <p>Ceci est ma page.</p>
+    <a href="#">Lien</a>
+</body>
+</html>
+
+
+
+
+# COMMANDES GIT
+
+## 1. Configuration de Git
+
+Configurer son nom :
+git status
+git config --global user.name "Votre Nom"
+
+Configurer son adresse e-mail :
+
+git config --global user.email "[votre@email.com](mailto:votre@email.com)"
+
+Voir la configuration :
+
+git config --list
+
+## 2. Créer un dépôt Git
+
+Créer un nouveau dossier :
+
+mkdir mon-projet
+
+Entrer dans le dossier :
+
+cd mon-projet
+
+Initialiser Git :
+
+git init
+
+→ Transforme le dossier en dépôt Git.
+
+## 3. Vérifier l'état du projet
+
+git status
+
+→ Affiche les fichiers modifiés, ajoutés ou non suivis.
+
+## 4. Ajouter des fichiers
+
+Ajouter un fichier précis :
+
+git add fichier.txt
+
+Ajouter tous les fichiers :
+
+git add .
+
+→ Prépare les fichiers pour le prochain commit.
+
+## 5. Enregistrer les modifications
+
+git commit -m "Mon premier commit"
+
+→ Enregistre les modifications dans l'historique Git.
+
+Voir l'historique :
+
+git log
+
+Historique résumé :
+
+git log --oneline
+
+## 6. Voir les modifications
+
+Voir les modifications qui ne sont pas encore ajoutées :
+
+git diff
+
+Voir les modifications déjà préparées avec git add :
+
+git diff --staged
+
+## 7. Annuler des modifications
+
+Annuler les modifications d'un fichier non commité :
+
+git restore fichier.txt
+
+Retirer un fichier de la zone de préparation :
+
+git restore --staged fichier.txt
+
+## 8. Travailler avec les branches
+
+Voir les branches :
+
+git branch
+
+Créer une branche :
+
+git branch nouvelle-branche
+
+Changer de branche :
+
+git switch nouvelle-branche
+
+Créer ET changer de branche :
+
+git switch -c nouvelle-branche
+
+→ Une branche permet de travailler sur une fonctionnalité sans modifier directement une autre branche.
+
+## 9. Fusionner une branche
+
+Se placer sur la branche qui doit recevoir les modifications :
+
+git switch main
+
+Fusionner une autre branche :
+
+git merge nouvelle-branche
+
+→ Ajoute les modifications de "nouvelle-branche" dans "main".
+
+## 10. Supprimer une branche
+
+Supprimer une branche locale :
+
+git branch -d nouvelle-branche
+
+## 11. Connecter un projet à GitHub
+
+Ajouter un dépôt distant :
+
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+
+Vérifier le dépôt distant :
+
+git remote -v
+
+## 12. Envoyer le projet sur GitHub
+
+Premier envoi :
+
+git push -u origin main
+
+Les envois suivants :
+
+git push
+
+→ Envoie les commits locaux vers GitHub.
+
+## 13. Récupérer un projet depuis GitHub
+
+Cloner un dépôt :
+
+git clone https://github.com/USERNAME/REPOSITORY.git
+
+→ Télécharge le dépôt GitHub sur votre ordinateur.
+
+## 14. Récupérer les modifications
+
+Télécharger les modifications et les intégrer :
+
+git pull
+
+→ Récupère les modifications du dépôt distant et les fusionne avec votre branche actuelle.
+
+## 15. Télécharger seulement les informations du dépôt distant
+
+git fetch
+
+→ Récupère les informations du dépôt distant sans modifier directement votre travail.
+
+## 16. Voir les dépôts distants
+
+git remote -v
+
+→ Affiche les connexions avec les dépôts distants.
+
+## 17. Renommer une branche
+
+git branch -M main
+
+→ Renomme la branche actuelle en "main".
+
+# WORKFLOW GIT CLASSIQUE
+
+Après avoir modifié votre projet :
+
+1. Vérifier les modifications :
+
+git status
+
+2. Ajouter les fichiers :
+
+git add .
+
+3. Créer un commit :
+
+git commit -m "Description des modifications"
+
+4. Envoyer sur GitHub :
+
+git push
+
+# EXEMPLE COMPLET
+
+Créer un projet :
+
+mkdir projet
+
+cd projet
+
+git init
+
+Créer/modifier les fichiers du projet.
+
+Puis :
+
+git status
+
+git add .
+
+git commit -m "Premier commit"
+
+git branch -M main
+
+git remote add origin https://github.com/USERNAME/projet.git
+
+git push -u origin main
+
+# LES 10 COMMANDES À RETENIR
+
+git init
+→ Créer un dépôt Git
+
+git status
+→ Voir l'état du projet
+
+git add .
+→ Ajouter toutes les modifications
+
+git commit -m "message"
+→ Enregistrer les modifications
+
+git log
+→ Voir l'historique
+
+git branch
+→ Voir les branches
+
+git switch nom-branche
+→ Changer de branche
+
+git merge nom-branche
+→ Fusionner une branche
+
+git pull
+→ Récupérer les modifications
+
+git push
+→ Envoyer les modifications vers GitHub
