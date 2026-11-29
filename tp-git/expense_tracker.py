@@ -28,31 +28,6 @@ def show_total():
     print(f"{total:.2f}")
 
 
-def delete_expense():
-    if len(expenses) == 0:
-        print("Aucune depense a supprimer.")
-        return
-
-    num = int(input("Numero de la depense a supprimer : "))
-    if 1 <= num <= len(expenses):
-        removed_name, removed_amount = expenses.pop(num - 1)
-        print(f"{removed_name} supprimé")
-    else:
-        print("Numero invalide.")
-
-
-def show_average():
-    if len(expenses) == 0:
-        print("0.00")
-        return
-
-    total = 0
-    for name, amount in expenses:
-        total += amount
-    avg = total / len(expenses)
-    print(f"{avg:.2f}")
-
-
 def main():
     while True:
         print("\n===== EXPENSE TRACKER =====")
@@ -60,8 +35,6 @@ def main():
         print("2. View expenses")
         print("3. Show total")
         print("4. Exit")
-        print("5. Delete an expense")
-        print("6. Show average")
 
         choice = input("Choose an option: ")
 
@@ -74,10 +47,6 @@ def main():
         elif choice == "4":
             print("Goodbye!")
             break
-        elif choice == "5":
-            delete_expense()
-        elif choice == "6":
-            show_average()
         else:
             print("Invalid option.")
 
