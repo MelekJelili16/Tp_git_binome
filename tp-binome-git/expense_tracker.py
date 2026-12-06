@@ -31,6 +31,7 @@ def main():
         print("2. Afficher les depenses")
         print("3. Afficher le total")
         print("4. Quitter")
+        print("\n===== PERSONAL BUDGET MANAGER =====")
         choice = input("Votre choix : ")
         if choice == "1":
             add_expense()
